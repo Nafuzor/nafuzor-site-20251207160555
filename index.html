@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 Сайт nafuzor</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #ffd700, #ff8c00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .highlight {
+            color: #ffd700;
+            font-weight: bold;
+        }
+        
+        .info-box {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 25px 0;
+            text-align: left;
+            border-left: 4px solid #ffd700;
+        }
+        
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .info-row:last-child {
+            border-bottom: none;
+        }
+        
+        .label {
+            font-weight: 600;
+            color: #ccc;
+        }
+        
+        .value {
+            font-family: 'Courier New', monospace;
+            color: #ffd700;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .feature {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .status {
+            display: inline-block;
+            padding: 8px 20px;
+            background: #10b981;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            margin-top: 20px;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.7; }
+            100% { opacity: 1; }
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🚀</div>
+        <h1>Добро пожаловать, <span class="highlight">@nafuzor</span>!</h1>
+        <p>Твой персональный сайт успешно создан и размещен на GitHub Pages</p>
+        
+        <div class="info-box">
+            <div class="info-row">
+                <span class="label">👤 Пользователь:</span>
+                <span class="value">@nafuzor</span>
+            </div>
+            <div class="info-row">
+                <span class="label">🆔 Telegram ID:</span>
+                <span class="value">7063766212</span>
+            </div>
+            <div class="info-row">
+                <span class="label">📁 Репозиторий:</span>
+                <span class="value">nafuzor-site-20251207160555</span>
+            </div>
+            <div class="info-row">
+                <span class="label">⏰ Создан:</span>
+                <span class="value">16:05:59</span>
+            </div>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <h3>⚡ Быстро</h3>
+                <p>Создан за несколько секунд</p>
+            </div>
+            <div class="feature">
+                <h3>🌐 Доступен</h3>
+                <p>Работает 24/7 по всему миру</p>
+            </div>
+            <div class="feature">
+                <h3>🎨 Стильно</h3>
+                <p>Современный дизайн</p>
+            </div>
+        </div>
+        
+        <div class="status">✅ САЙТ АКТИВЕН И РАБОТАЕТ</div>
+        
+        <p style="margin-top: 30px; opacity: 0.8; font-size: 0.9rem;">
+            ✨ Автоматически создано Telegram ботом
+        </p>
+    </div>
+    
+    <script>
+        // Простая анимация
+        document.addEventListener('DOMContentLoaded', function() {
+            const features = document.querySelectorAll('.feature');
+            features.forEach((feature, index) => {
+                setTimeout(() => {
+                    feature.style.opacity = '1';
+                    feature.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+        });
+    </script>
+</body>
+</html>
